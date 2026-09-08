@@ -10,7 +10,7 @@ If your mouse wheel moves the page in stiff, notched steps, Mouse SR turns those
 
 ## Download
 
-[Download Mouse SR for Mac](https://github.com/givebest/swift-mouse-sr/raw/refs/heads/main/releases/MouseSR.dmg)
+[Download Mouse SR for Mac](https://github.com/givebest/swift-mouse-sr/releases/latest/download/MouseSR.dmg)
 
 Mouse SR requires **macOS 15 or later**. Download the `.dmg`, open it, and drag Mouse SR into your Applications folder.
 

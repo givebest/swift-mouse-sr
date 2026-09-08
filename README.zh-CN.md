@@ -10,7 +10,7 @@ Mouse SR 是一款 macOS 小工具，主要解决两件事：让普通鼠标的�
 
 ## 下载
 
-[下载最新版 Mouse SR for Mac](https://github.com/givebest/swift-mouse-sr/raw/refs/heads/main/releases/MouseSR.dmg)
+[下载最新版 Mouse SR for Mac](https://github.com/givebest/swift-mouse-sr/releases/latest/download/MouseSR.dmg)
 
 Mouse SR 支持 **macOS 15 及以上版本**。建议下载 `.dmg` 安装包，打开后将 Mouse SR 拖入“应用程序”文件夹即可。
 

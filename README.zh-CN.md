@@ -14,7 +14,9 @@ Mouse SR 是一款 macOS 小工具，主要解决两件事：让普通鼠标的�
 
 Mouse SR 支持 **macOS 15 及以上版本**。建议下载 `.dmg` 安装包，打开后将 Mouse SR 拖入“应用程序”文件夹即可。
 
-首次使用平滑滚动时，macOS 会要求授予“辅助功能”权限，应用会引导你打开对应的系统设置。Finder 右键工具需要另外启用 Mouse SR Finder 扩展，并在应用中选择允许使用这些菜单的文件夹。
+在 **macOS 27.3 及以上版本**，平滑滚动和按键映射需要全局控制权限。较早的系统使用「辅助功能」权限。[安装指南](https://hp60.com/mouse-sr/zh-hans/install/#accessibility)介绍了各项系统提示，以及如何在保留权限的情况下关闭「实时活动」。
+
+Finder 右键工具可单独使用。启用 Mouse SR Finder 扩展，并在应用中选择要显示右键菜单的文件夹即可。
 
 Mouse SR Pro 提供 7 天完整功能试用，试用不会自动续费或扣费。试用结束后，平滑滚动和 Finder 右键工具会暂停使用；你可以[一次性购买永久版](https://hp60.com/mouse-sr/pricing/)，不需要订阅，一份许可证最多可激活 3 台 Mac。
 

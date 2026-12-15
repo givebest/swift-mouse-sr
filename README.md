@@ -14,7 +14,9 @@ If your mouse wheel moves the page in stiff, notched steps, Mouse SR turns those
 
 Mouse SR requires **macOS 15 or later**. Download the `.dmg`, open it, and drag Mouse SR into your Applications folder.
 
-The first time you enable smooth scrolling, Mouse SR will guide you to grant Accessibility permission in System Settings. To use the Finder tools, you also need to enable the Mouse SR Finder extension and choose which folders may show its menu items.
+On **macOS 27.3 and later**, smooth scrolling and button mapping require system-wide control. On earlier versions, grant Accessibility access. The [setup guide](https://hp60.com/mouse-sr/install/#accessibility) explains the permission prompts and how to turn off Live Activity without changing access.
+
+Finder tools work independently. Enable the Mouse SR Finder extension and choose the folders where you want its menu items to appear.
 
 Mouse SR Pro includes a free 7-day trial of every feature. The trial does not renew, and you will never be charged automatically. When it ends, smooth scrolling and Finder actions pause until you [buy a lifetime license](https://hp60.com/mouse-sr/pricing/). There is no subscription, and one license can activate up to three Macs.
 
